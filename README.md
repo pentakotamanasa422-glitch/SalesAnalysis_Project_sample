@@ -1,2 +1,0 @@
-# SalesAnalysis_Project_sample
-SalesAnalysis_Project
